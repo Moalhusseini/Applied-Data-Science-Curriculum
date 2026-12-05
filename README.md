@@ -202,7 +202,7 @@ Project:
 Project:
 - Image Classification
 
-### Chapter 15: RNN and LSTM
+### Chapter 15: MLP, CNN, RNN and LSTM
 
 Project:
 - Time Series Prediction
@@ -231,24 +231,10 @@ to generate actionable business insights and decision support.
 
 ---
 
-## Volume VIII — Astrophysics Applications
-
-The final volume demonstrates how Data Science methodologies can be applied to real astronomical datasets.
-
-Projects include:
-
-- Star Classification
-- Galaxy Clustering
-- Exoplanet Detection
-- Astronomical Time Series Analysis
-- Dimensionality Reduction for Astronomical Survey Data
-
----
-
 # Technologies and Tools
 
 - Python
-- Jupyter Notebook
+- google colab
 - Pandas
 - NumPy
 - SciPy
@@ -289,12 +275,10 @@ Upon completing this curriculum, readers will have gained practical experience i
 - Time Series Analysis
 - Dimensionality Reduction
 - Anomaly Detection
+- Deep Learning
 - Natural Language Processing
 - Recommendation Systems
-- Deep Learning
-- Business Intelligence
 - Decision Support Systems
-- Astrophysics Applications
 
 The final outcome of this project will be:
 
@@ -315,8 +299,6 @@ Research Interests:
 - Applied Data Science
 - Machine Learning
 - Business Intelligence
-- Scientific Research
-- Astrophysics
 - Quantitative Analysis
 
 ---
